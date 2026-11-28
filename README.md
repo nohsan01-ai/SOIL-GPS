@@ -1,0 +1,1 @@
+土壌採取地点の地理情報をiPhoneから取得するWebApplicatinです。
